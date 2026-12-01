@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "TomTicket API v2.0",
-    "updated_at": "2026-11-30T12:37:15.496Z",
-    "total_records": 1637,
+    "updated_at": "2026-12-01T03:05:17.343Z",
+    "total_records": 1638,
     "privacy": "sanitized-v1",
     "oldest_creation_date": "2023-06-07T14:16:47.000Z",
-    "newest_creation_date": "2026-11-30T12:21:46.000Z"
+    "newest_creation_date": "2026-11-30T15:26:25.000Z"
   },
   "data": [
     {
@@ -14,9 +14,28 @@
           "name": "Gerência Fin / Fis"
         }
       },
+      "priority": 3,
+      "creation_date": "2026-11-30 12:26:25-03:00",
+      "end_date": null,
+      "sla": {
+        "deadline": {
+          "accomplished": null
+        }
+      },
+      "reopened": false,
+      "status": {
+        "description": "Sem atendente vinculado"
+      }
+    },
+    {
+      "customer": {
+        "organization": {
+          "name": "Gerência Fin / Fis"
+        }
+      },
       "priority": 2,
       "creation_date": "2026-11-30 09:21:46-03:00",
-      "end_date": null,
+      "end_date": "2026-11-30 09:53:55-03:00",
       "sla": {
         "deadline": {
           "accomplished": true
@@ -24,7 +43,7 @@
       },
       "reopened": false,
       "status": {
-        "description": "Aguardando interação do atendente"
+        "description": "Finalizado"
       }
     },
     {
@@ -73,7 +92,7 @@
       },
       "priority": 2,
       "creation_date": "2026-11-27 14:43:58-03:00",
-      "end_date": null,
+      "end_date": "2026-11-30 11:21:11-03:00",
       "sla": {
         "deadline": {
           "accomplished": true
@@ -81,7 +100,7 @@
       },
       "reopened": false,
       "status": {
-        "description": "Respondido, aguardando resposta do cliente"
+        "description": "Finalizado"
       }
     },
     {

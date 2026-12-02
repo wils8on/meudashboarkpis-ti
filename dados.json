@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "TomTicket API v2.0",
-    "updated_at": "2026-12-01T21:09:22.519Z",
+    "updated_at": "2026-12-02T16:49:33.071Z",
     "total_records": 1639,
     "privacy": "sanitized-v1",
     "oldest_creation_date": "2023-06-07T14:16:47.000Z",
@@ -16,15 +16,15 @@
       },
       "priority": 2,
       "creation_date": "2026-12-01 11:49:17-03:00",
-      "end_date": null,
+      "end_date": "2026-12-02 12:03:09-03:00",
       "sla": {
         "deadline": {
           "accomplished": true
         }
       },
-      "reopened": false,
+      "reopened": true,
       "status": {
-        "description": "Aguardando interação do atendente"
+        "description": "Finalizado"
       }
     },
     {
